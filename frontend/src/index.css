@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --green-900: #173404;
+  --green-800: #27500A;
+  --green-700: #3B6D11;
+  --green-600: #639922;
+  --green-100: #C0DD97;
+  --green-50: #EAF3DE;
+  --amber-600: #BA7517;
+  --amber-400: #EF9F27;
+  --amber-50: #FAEEDA;
+  --gray-900: #2C2C2A;
+  --gray-600: #5F5E5A;
+  --gray-200: #B4B2A9;
+  --gray-50: #F1EFE8;
+  --white: #ffffff;
+}
+
+body { font-family: 'DM Sans', sans-serif; }
+
+#root { width: 100%; max-width: 100%; margin: 0; border: none; }
